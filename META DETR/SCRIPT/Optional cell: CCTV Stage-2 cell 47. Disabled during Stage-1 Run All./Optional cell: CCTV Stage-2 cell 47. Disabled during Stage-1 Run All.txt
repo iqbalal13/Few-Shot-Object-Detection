@@ -1,0 +1,4 @@
+if RUN_STAGE2_WORKFLOW: ## 17. G5 — Three independent CCTV person-only training runs
+
+Each shot is initialized again from **the same** Stage1 COCO-80 checkpoint. **Never chain 1→3→5.** Original engine trains, CCTV-Val AP50:95 selects `best.pth` (checkpoint with highest validation AP50:95). Early stopping based on validation only. The test set is not used.
+else: print('CCTV Stage-2 cell 47' + " skipped (Stage-1-only Run All).")
