@@ -1,0 +1,3 @@
+PERSON-ONLY starts here, not on Stage1 COCO. Each image selected for K-shot training keeps ALL person boxes. Splits are normalized to COCO category ID=1 and checked for duplicate file basenames. Camera/time and near-duplicate frame leakage require manual audit.
+
+Varian Freeze3: Stage 2 dijalankan independen setelah checkpoint Freeze3 disetujui. Aturan pembekuan Stage 2 dari notebook asli dipertahankan tanpa perubahan.
