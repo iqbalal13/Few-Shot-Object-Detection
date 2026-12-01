@@ -1,0 +1,4 @@
+if RUN_STAGE2_WORKFLOW: ## 16. G4 full-detector single-class smoke tests (1/3/5)
+
+Audits episode size 1, strict checkpoint transfer (includes `class_embed` and positional buffer), original support sampling, original loss, full backward and optimizer. No checkpoint is saved by smoke. All three shots must pass before Stage2 training.
+else: print('CCTV Stage-2 cell 43' + " skipped (Stage-1-only Run All).")
