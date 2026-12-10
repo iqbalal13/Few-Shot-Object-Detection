@@ -1,0 +1,4 @@
+1. Source code lengkap (self-contained)
+Sel-sel %%writefile berikut membuat modul PyTorch di runtime. Notebook ini tidak perlu menyalin repository SA-PE-DA dari internet; hanya checkpoint CenterNet asli, dataset COCO resmi, dan library pip yang diunduh.
+
+Catatan audit: model.py sekarang mempertahankan 80 output heatmap dari checkpoint resmi. Phase source melatih Fusion + Gate + 3 detection heads; phase target membekukan semuanya kecuali 128 parameter FiLM. Semua 80 anotasi COCO dipakai untuk supervisi source.
